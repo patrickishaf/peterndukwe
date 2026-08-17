@@ -128,13 +128,13 @@ const projects: Project[] = [
 const experiences: Experience[] = [
   {
     period: 'JAN 2025 — PRESENT',
-    role: 'Tech Lead',
+    role: 'Engineering Manager',
     company: 'RoqquPay',
     location: 'Lagos, Nigeria',
     current: true,
     bullets: [
       'Lead engineering for an internally built customer engagement and CRM platform, reducing reliance on Intercom.',
-      'Manage development of the company’s B2B API platform, opening a new revenue stream for enterprise integrations.',
+      // 'Manage development of the company’s B2B API platform, opening a new revenue stream for enterprise integrations.',
       'Oversee delivery, sprint execution, code quality, recruiting, technical assessments, and engineering standards.',
       'Mentor engineers through performance reviews, career development, and focused skill-up programs.',
     ],
@@ -145,11 +145,11 @@ const experiences: Experience[] = [
     company: 'RoqquPay',
     location: 'Lagos, Nigeria',
     bullets: [
-      'Designed the architecture for a message-driven microservice ecosystem powering multi-currency payments and trading.',
+      // 'Designed the architecture for a message-driven microservice ecosystem powering multi-currency payments and trading.',
       'Led a team building a fintech payment solution integrating with European banking rails.',
-      'Designed REST and GraphQL APIs using Go and TypeScript, with encryption and data-security systems for financial data.',
-      'Led database design across Postgres and MySQL, and implemented production observability with Sentry, Prometheus, and Grafana.',
-      'Provisioned infrastructure using AWS CloudFormation and drove incident resolution, testing, and continuous delivery.',
+      'Designed REST APIs using TypeScript, with encryption and data-security systems for financial data.',
+      'Led database design across MySQL databases, and implemented production observability with Logtail and Betterstack.',
+      'Provisioned infrastructure using DigitalOcean Droplets and drove incident resolution, testing, and continuous delivery.',
     ],
   },
   {
